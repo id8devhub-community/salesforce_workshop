@@ -226,10 +226,8 @@ Participants gain exposure to skills that map directly onto real job roles — n
 
 **Built by Agentblazers**
 
-*Salesforce Agentforce Developer Workshop — Proposal for Colleges & Developer Communities*
+*Salesforce Agentforce Developer Workshop - Proposal for Colleges & Developer Communities*
 
 <br/>
-
-![Visitors](https://img.shields.io/badge/dynamic/json?color=0070D2&label=Visitors&query=value&url=https://api.countapi.xyz/hit/agentforce-workshop/readme&style=flat-square)
 
 </div>
