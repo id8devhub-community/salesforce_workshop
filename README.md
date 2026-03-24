@@ -141,7 +141,6 @@ Unlike most AI learning content, this workshop is **grounded in real industry us
 <div align="center">
 
 | | | |
-|:---:|:---:|:---:|
 | **Expert-Led Sessions** | **Structured Curriculum** | **Hands-On Exercises** |
 | Industry practitioners with real Salesforce + AI experience | Carefully designed path from concepts to production | Real tasks, real agents, real outcomes |
 | **Learning Resources** | **Post-Session Support** | **Certificates** |
