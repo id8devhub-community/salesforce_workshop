@@ -22,7 +22,7 @@
 
 <br/>
 
-<img src="assets/agentforce-team.png" width="75%" alt="Agentforce Team" />
+<img src="assets/sf.jpeg" width="75%" alt="Agentforce Team" />
 
 <br/><br/>
 
